@@ -11,10 +11,23 @@ Mis à jour : 29/11/2026 — Jour 1 (Noha quitte Zeiss : samedi entièrement lib
 | 6 | Auchan Drive | Préparateur drive étudiant (vendredi) | Mantes-la-Jolie (78) | https://fr.jooble.org/emploi-auchan-drive/Mantes+la+Jolie%2C-Yvelines | — | — | — | PRIORITÉ — à vérifier | — | Non indiqué |
 | 7 | E.Leclerc Drive | Préparateur de commandes étudiant, ven 18h-minuit + sam 13h-19h (12h/sem) | Rueil-Malmaison (92) | https://fr.indeed.com/q-leclerc-week-end-l-%C3%8Ele-de-france-emplois.html | — | — | — | Horaires parfaits mais ~25 km — à vérifier | — | Non indiqué |
 | 8 | E.Leclerc Drive | Drive (poste non précisé) | Conflans-Sainte-Honorine (78) | https://fr.jooble.org/emploi-leclerc-drive/Conflans+Sainte+Honorine%2C-Yvelines | — | — | — | À vérifier / candidature spontanée possible | — | Non indiqué |
+| 9 | Aquila RH / Mistertemp (ton ancienne agence) | Autres missions logistique vendredi/samedi | Les Mureaux & secteur | (contact déjà connu de Noha) | — | Appel / mail | — | PRIORITÉ N°1 — à contacter | — | ~SMIC+ |
+| 10 | Manpower Les Mureaux (25-29 rue Carnot) | Agent logistique intérim + inscription étudiant week-end | Les Mureaux (78) | https://vosagences.manpower.fr/ile-de-france/yvelines/les-mureaux/manpower-les-mureaux-646 | — | Agence / en ligne | — | PRIORITÉ — à contacter | — | 12,50 €/h brut (annonce) |
+| 11 | Manpower Poissy (3 bd Devaux) | Inscription intérim étudiant logistique | Poissy (78) | https://vosagences.manpower.fr/ile-de-france/yvelines | — | Agence | — | À contacter | — | — |
+| 12 | Manpower Mantes-la-Jolie | Inscription intérim étudiant logistique | Mantes-la-Jolie (78) | https://vosagences.manpower.fr/ile-de-france/yvelines | — | Agence | — | À contacter | — | — |
+| 13 | Start People (agence Poissy/Orgeval) | Intérim étudiant / logistique | Orgeval (78) | https://www.startpeople.fr/nos-agences/start-people-mantes-la-jolie | — | Agence / en ligne | — | À contacter | — | — |
+| 14 | Start People Mantes-la-Jolie | Logisticien intérim | Mantes / Les Mureaux | https://www.startpeople.fr/nos-agences/start-people-mantes-la-jolie | — | Agence / en ligne | — | À contacter | — | — |
+| 15 | Synergie Poissy (17 rue Maurice Berteaux) | Intérim logistique | Poissy (78) | — | — | Agence | — | À contacter | — | — |
+| 16 | Option Intérim Les Mureaux | Intérim logistique | Les Mureaux (78) | https://optioninterim.fr/villes/les-mureaux/ | — | Agence (fermé le WE) | — | À contacter | — | — |
+| 17 | Intermarché Mantes-la-Jolie | Employé commercial job étudiant sam + dim | Mantes-la-Jolie (78) | https://www.glassdoor.fr/job-listing/employe-commercial-hf-job-%C3%A9tudiant-samedi-et-dimanche-intermarch%C3%A9-JV_IC2942092_KO0,53_KE54,65.htm?jl=1009902490902 | — | Annonce / magasin | — | À vérifier (annonce possiblement ancienne ; dimanche demandé) | — | Non indiqué |
+| 18 | Enseigne non précisée | CDD 14/11–20/12, 10 h/sem samedi + dimanche (renfort Noël) | Buchelay (78) | https://fr.jooble.org/emploi-%C3%A9tudiant-week-end/Mantes+la+Jolie%2C-Yvelines | — | Annonce | — | À vérifier vite (déjà commencé) | — | Non indiqué |
+| 19 | Lidl Chanteloup-les-Vignes (ZAC des Cettons) | Candidature spontanée employé polyvalent | Chanteloup (78) | https://emplois.lidl.fr | — | Site carrières | — | Spontanée — à faire | — | — |
+| 20 | Carrefour Flins-sur-Seine (hyper) | Candidature spontanée mise en rayon / drive | Flins (78) | https://recrute.carrefour.fr | — | Site carrières | — | Spontanée — à faire | — | — |
+| 21 | Auchan Buchelay / Mantes (hyper + drive) | Candidature spontanée étudiant | Buchelay (78) | https://www.auchan-recrute.fr | — | Site carrières | — | Spontanée — à faire (complète la piste 6) | — | — |
 | 5 | Colis Privé | Chauffeur livreur (CDI) | Ecquevilly (78) | https://fr.indeed.com/q-livreur-colis-l-yvelines-emplois.html | — | — | — | Peu compatible (CDI, sans doute temps plein) — à vérifier si temps partiel | — | 12,31–12,32 €/h (brut probable) |
 
 ## Compteurs (Jour 1)
-- Pistes repérées : 8 (dont 0 vérifiée comme encore active)
+- Pistes repérées : 21 (8 annonces, 7 agences d'intérim, 6 cibles spontanées) — 0 vérifiée active
 - Recruteurs contactés : 0
 - Candidatures envoyées : 0
 - Réponses / entretiens / refus : 0 / 0 / 0

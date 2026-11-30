@@ -44,3 +44,25 @@ Mis à jour : 30/11/2026 (9 candidatures envoyées par Noha) — Jour 1 (Noha qu
 - Recruteurs contactés : 0
 - Candidatures envoyées : 9 (30/11, déclarées par Noha) — Aquila RH : appel à confirmer
 - Réponses / entretiens proposés / entretiens confirmés / refus : 0 / 0 / 0 / 0
+## Confirmations reçues par mail (vérif Gmail du 30/11)
+Accusés de réception automatiques, ce ne sont PAS encore des réponses de recruteurs.
+| Plateforme | Poste | Statut |
+|---|---|---|
+| Indeed | Préparateur de commandes 10 h samedi uniquement (Herblay) | Reçue |
+| Indeed | Employé(e) polyvalent(e) **en alternance** | Reçue — ⚠️ alternance, compatible avec le BTS ? |
+| Carrefour (iCIMS) | 2 candidatures enregistrées | Reçues |
+| Carrefour (iCIMS) | Employé de rayon non alimentaire **CQP en alternance** | ⚠️ À FINALISER — mais alternance |
+| SmartRecruiters (Mousquetaires) | Préparateur drive | Reçue |
+| SmartRecruiters | Préparateur de commandes drive | Reçue |
+| SmartRecruiters | Préparateur drive – contrat étudiant | Reçue |
+| SmartRecruiters | Préparateur drive – étudiant vendredi | Reçue |
+| SmartRecruiters | Employé commercial polyvalent | Reçue |
+| SmartRecruiters | Employé commercial job étudiant samedi + dimanche | Reçue |
+| SmartRecruiters | Équipier de commerce ×2 | Reçues |
+| E.Leclerc | Réf 26-21832 | Reçue |
+| Lidl | Préparateur de commandes étudiant | Reçue |
+| HelloWork | Auchan Retail France | Reçue |
+| HelloWork | JD Sports | Reçue |
+| Gojob | Préparateur de commandes drive – Limay | ⚠️ À COMPLÉTER |
+Total confirmé : ~17 candidatures. Réponses de recruteurs : 0. Entretiens : 0. Refus : 0.
+Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – préparateur de commandes.

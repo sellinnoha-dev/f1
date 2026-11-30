@@ -1,13 +1,13 @@
 # Suivi candidatures — job étudiant (départ Verneuil-sur-Seine)
 
-Mis à jour : 29/11/2026 (soir : vérifs Claude in Chrome) — Jour 1 (Noha quitte Zeiss : samedi entièrement libre + vendredi dès 15h)
+Mis à jour : 30/11/2026 (recherche auto du matin) — Jour 1 (Noha quitte Zeiss : samedi entièrement libre + vendredi dès 15h)
 
 | # | Entreprise | Poste | Lieu | Lien | Date candidature | Mode | Message envoyé | Statut | Relance | Salaire |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Non confirmé (Intersport ?) | Préparateur de commandes, 10 h, samedi uniquement | Herblay-sur-Seine (95) | https://fashionunited.fr/fashion-jobs/preparateur-de-commande-h-f-10-h-samedi-uniquement-herblay-sur-seine-2021126 | — | — | — | ACTIVE (vérifiée 29/11, publiée 7/10) — formulaire JobAffinity commencé, bloqué faute de CV joint | — | Non indiqué |
 | 2 | Client agroalimentaire via Randstad | Préparateur de commandes étudiant, samedi | Non précisé | https://www.randstad.fr/offre/001-dth-0000033_01l/preparateur_de_commandes_etudiant_f_h_-_le_samedi | — | — | — | MORTE (lien redirige vers liste générale) | — | Non indiqué |
 | 3 | Chronodrive | Préparateur de commandes temps partiel (CDI) | Cergy (95) | https://fr.indeed.com/cmp/Chronodrive | — | — | — | À vérifier (annonce > 30 j ; samedis + certains dimanches demandés) | — | Fixe + variable |
-| 4 | Intermarché | Employé commercial étudiant week-end | Orgeval / Mantes-la-Jolie (78) | https://www.distrijob.fr/emploi/emploi-etudiant/cergy-95.aspx | — | — | — | À vérifier (annonces d'août 2026) | — | Non indiqué |
+| 4 | Intermarché Orgeval | Employé commercial étudiant, week-ends uniquement | Orgeval (78) | https://fr.jooble.org/emploi-%C3%A9tudiant-week-end/Yvelines-(78) | — | Annonce | — | À vérifier (repérée de nouveau le 30/11) | — | Non indiqué |
 | 6 | Auchan Drive | Préparateur drive étudiant (vendredi) | Mantes-la-Jolie (78) | https://fr.jooble.org/emploi-auchan-drive/Mantes+la+Jolie%2C-Yvelines | — | — | — | Introuvable sur Jooble et Auchan Recrute (vérifié 29/11) | — | Non indiqué |
 | 7 | E.Leclerc Drive | Préparateur de commandes étudiant, ven 18h-minuit + sam 13h-19h (12h/sem) | Rueil-Malmaison (92) | https://fr.indeed.com/q-leclerc-week-end-l-%C3%8Ele-de-france-emplois.html | — | — | — | Horaires parfaits mais ~25 km — à vérifier | — | Non indiqué |
 | 8 | E.Leclerc Drive | Drive (poste non précisé) | Conflans-Sainte-Honorine (78) | https://fr.jooble.org/emploi-leclerc-drive/Conflans+Sainte+Honorine%2C-Yvelines | — | — | — | Pas de spontanée possible ; offres du coin incompatibles (4h-10h 6j/7, temps plein) | — | Non indiqué |
@@ -26,11 +26,21 @@ Mis à jour : 29/11/2026 (soir : vérifs Claude in Chrome) — Jour 1 (Noha quit
 | 21 | Auchan Buchelay / Mantes (hyper + drive) | Candidature spontanée étudiant | Buchelay (78) | https://www.auchan-recrute.fr | — | Site carrières | — | Rien à Mantes/Buchelay sur Auchan Recrute (vérifié 29/11) | — | — |
 | 22 | Auchan Verneuil-sur-Seine | Équipier de commerce, CDI temps partiel | Verneuil-sur-Seine (78) | https://www.auchan-recrute.fr | — | Site carrières | — | PRIORITÉ — offres publiées le 28/11, à préparer | — | Non indiqué |
 | 23 | Groupement Mousquetaires (Intermarché) | Préparateur drive, CDI temps partiel | Mantes-la-Jolie (78) | https://fr.jooble.org | — | Annonce | — | PRIORITÉ — à préparer | — | Non indiqué |
-| 24 | Carrefour Flins-sur-Seine | Employé de rayon / caisse « Idéal étudiant » | Flins (78) | https://www.welcometothejungle.com | — | Annonce WTTJ | — | PRIORITÉ — remplace la spontanée n°20 | — | Non indiqué |
+| 24 | Carrefour Flins-sur-Seine | Employé de rayon (F/H) « Idéal étudiant », temps partiel | Flins (78) | https://www.welcometothejungle.com/fr/pages/travailler-chez-carrefour | — | Annonce WTTJ | — | PRIORITÉ — vue en ligne 29/11 (Chrome) | — | 638 €/mois (brut probable, selon annonce) |
+| 25 | Lidl Guitrancourt (2 route de Meulan) | CDI étudiant (7/10/14 h par semaine) | Guitrancourt (78) | https://fr.jooble.org/emploi-etudiant-lidl/Ile+de+France | — | Site Lidl / annonce | — | À vérifier | — | 784 €/mois (selon volume horaire) |
+| 26 | Carrefour Montesson | Employé de rayon « idéal étudiant », CDI | Montesson (78) | https://www.jobijoba.com/fr/annonce/54/ee7d5bd457e84ea3ef201792f4af336c | — | Annonce | — | À vérifier (~25 min) | — | Non indiqué |
+| 27 | Carrefour Chambourcy | Employé de rayon alimentaire | Chambourcy (78) | https://candidat.francetravail.fr/offres/recherche/detail/6298058 | — | France Travail | — | À vérifier (temps partiel étudiant ?) | — | Non indiqué |
+| 28 | Agence d'intérim d'Élancourt (mission à Maurepas) | Préparateur de commandes, samedis + vacances | Maurepas (78) | https://www.annuaire-mairie.fr/offre-emploi-elancourt.html | — | Agence | — | À vérifier (~35 min de route) | — | 11,90–12,70 €/h brut (annoncé) |
+| 29 | Intermarché Buc (Groupement Mousquetaires) | Préparateur drive, contrat étudiant 15 h | Buc (78) | https://fr.jooble.org/emploi-%C3%A9tudiant/Yvelines-(78) | — | Annonce | — | Basse priorité (~40 min) | — | Non indiqué |
+| 30 | Les Fermes de Gally | Préparateur de commandes week-end, étudiants | Saint-Cyr-l'École (78) | https://fr.jooble.org/emploi-%C3%A9tudiant-week-end/Yvelines-(78) | — | Annonce | — | Basse priorité (~35 min) | — | Non indiqué |
+| 31 | Decathlon Poissy | Candidature spontanée étudiant (vente / logistique magasin) | Poissy (78) | https://fr.indeed.com/Poissy-(78)-Emplois-Decathlon | — | Site carrières Decathlon | — | Spontanée — à faire (CV Vente) | — | — |
+| 32 | Employeur non précisé (Indeed) | Employé commercial étudiant – week-end | Conflans-Sainte-Honorine (78) | https://fr.indeed.com/q-job-etudiant,-16ans-vacances-l-78700-conflans-sainte-honorine-emplois.html | — | Annonce | — | À vérifier | — | Non indiqué |
+| 33 | Employeur non précisé (Jooble) | Agent polyvalent saisonnier, 1 week-end sur 2 | Poissy / Conflans | https://fr.jooble.org/emploi-%C3%A9tudiant-week-end/Conflans+Sainte+Honorine%2C-Yvelines | — | Annonce | — | À vérifier | — | Non indiqué |
+| 34 | Picnic | Préparateur de commandes (samedi possible) | Hub IDF — lieu à vérifier | https://jobs.picnic.app/fr/poste-vacant/preparateur-de-commandes | — | Site Picnic | — | À vérifier (lieu du hub) | — | Non indiqué |
 | 5 | Colis Privé | Chauffeur livreur (CDI) | Ecquevilly (78) | https://fr.indeed.com/q-livreur-colis-l-yvelines-emplois.html | — | — | — | Peu compatible (CDI, sans doute temps plein) — à vérifier si temps partiel | — | 12,31–12,32 €/h (brut probable) |
 
-## Compteurs (Jour 1)
-- Pistes repérées : 24 — vérifiées actives : 1 (Herblay) ; mortes/introuvables : 4
+## Compteurs (au 30/11)
+- Pistes au total : 34 (10 nouvelles le 30/11) — vérifiées actives : 2 (Intersport Herblay, Carrefour Flins) ; mortes/introuvables : 4
 - Recruteurs contactés : 0
 - Candidatures envoyées : 0
-- Réponses / entretiens / refus : 0 / 0 / 0
+- Réponses / entretiens proposés / entretiens confirmés / refus : 0 / 0 / 0 / 0

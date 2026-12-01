@@ -1,6 +1,6 @@
 # Suivi candidatures — job étudiant (départ Verneuil-sur-Seine)
 
-Mis à jour : 30/11/2026 (9 candidatures envoyées par Noha) — Jour 1 (Noha quitte Zeiss : samedi entièrement libre + vendredi dès 15h)
+Mis à jour : 01/12/2026 (recherche auto) — Jour 1 (Noha quitte Zeiss : samedi entièrement libre + vendredi dès 15h)
 
 | # | Entreprise | Poste | Lieu | Lien | Date candidature | Mode | Message envoyé | Statut | Relance | Salaire |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -37,6 +37,14 @@ Mis à jour : 30/11/2026 (9 candidatures envoyées par Noha) — Jour 1 (Noha qu
 | 32 | Employeur non précisé (Indeed) | Employé commercial étudiant – week-end | Conflans-Sainte-Honorine (78) | https://fr.indeed.com/q-job-etudiant,-16ans-vacances-l-78700-conflans-sainte-honorine-emplois.html | 30/11/2026 | Annonce Indeed | Message B (2026-11-30.md) | Candidature envoyée (déclarée par Noha) | 07/12/2026 | Non indiqué |
 | 33 | Employeur non précisé (Jooble) | Agent polyvalent saisonnier, 1 week-end sur 2 | Poissy / Conflans | https://fr.jooble.org/emploi-%C3%A9tudiant-week-end/Conflans+Sainte+Honorine%2C-Yvelines | — | Annonce | — | À vérifier | — | Non indiqué |
 | 34 | Picnic | Préparateur de commandes (samedi possible) | Hub IDF — lieu à vérifier | https://jobs.picnic.app/fr/poste-vacant/preparateur-de-commandes | — | Site Picnic | — | À vérifier (lieu du hub) | — | Non indiqué |
+| 35 | Truffaut Buchelay | Hôte de caisse / accueil week-end (~10 h, sam + dim) | Buchelay (78) | https://fr.indeed.com/emplois?l=Mantes-la-Jolie+%2878%29&q=Job+%C3%89tudiant%2C+Weekend%2C+Sephora | — | Annonce Indeed | — | À vérifier (dimanche inclus) | — | Non indiqué |
+| 36 | Sephora Mantes-la-Jolie | Job étudiant week-end (vente) | Mantes-la-Jolie (78) | https://fr.indeed.com/emplois?l=Mantes-la-Jolie+%2878%29&q=Job+%C3%89tudiant%2C+Weekend%2C+Sephora | — | Annonce Indeed | — | À vérifier (CV Vente) | — | Non indiqué |
+| 37 | Leroy Merlin Buchelay-Mantes | Candidature spontanée étudiant (logistique / mise en rayon) | Buchelay (78) | https://www.leroymerlin.fr/magasins/buchelay-mantes.html | — | Site carrières Leroy Merlin | — | Spontanée — à faire | — | — |
+| 38 | Start People Cergy | Inscription intérim étudiant (préparateur) | Cergy (95) | https://www.startpeople.fr/nos-agences/start-people-cergy | — | Agence | — | À contacter (l'offre C1 St-Ouen-l'Aumône est en semaine → pas compatible) | — | 12,31 €/h brut (offre semaine) |
+| 39 | Adecco Cergy | Préparateur intérim (client St-Ouen-l'Aumône) | Cergy / St-Ouen-l'Aumône (95) | https://fr.jooble.org/emploi-preparateur-commande/Cergy%2C-Val+d'Oise | — | Agence | — | À contacter (demander créneaux sam/vacances) | — | Non indiqué |
+| 40 | Interaction Pontoise | Préparateur de commandes (intérim) | Pontoise (95) | (alerte Jooble dans Gmail) | — | Agence | — | À contacter | — | Non indiqué |
+| 41 | Agence non précisée | Magasinier intérim, heures sup le week-end | Cergy (95) | https://www.meteojob.com/Cergy-(95)-Emploi-Pr%C3%A9parateur-De-Commandes | — | Annonce | — | À vérifier | — | 13,50 €/h (annoncé) |
+| 42 | Gojob (client grande distribution) | Préparateur de commandes drive intérim | Limay (78) | (mail Gojob 30/11) | — | Gojob | — | ⚠️ Candidature À COMPLÉTER | — | Non indiqué |
 | 5 | Colis Privé | Chauffeur livreur (CDI) | Ecquevilly (78) | https://fr.indeed.com/q-livreur-colis-l-yvelines-emplois.html | — | — | — | Peu compatible (CDI, sans doute temps plein) — à vérifier si temps partiel | — | 12,31–12,32 €/h (brut probable) |
 
 ## Compteurs (au 30/11)
@@ -65,4 +73,9 @@ Accusés de réception automatiques, ce ne sont PAS encore des réponses de recr
 | HelloWork | JD Sports | Reçue |
 | Gojob | Préparateur de commandes drive – Limay | ⚠️ À COMPLÉTER |
 Total confirmé : ~17 candidatures. Réponses de recruteurs : 0. Entretiens : 0. Refus : 0.
+
+### Mise à jour Gmail 01/12
+- HelloWork : CV consulté par **JD Sports** (vendeur CDD temps partiel) et **Jack & Jones** (vendeur prêt-à-porter temps partiel) — signal positif, pas encore une réponse.
+- ⚠️ **Aquila RH Le Vésinet (30/11)** : « nouveau contrat à signer » pour une mission chez CARL ZEISS VISION FRANCE via l'app Mistertemp — à clarifier avec Noha (il pensait ne plus y travailler). NE RIEN SIGNER sans qu'il ait lu les dates/horaires.
+- Toujours à faire : Gojob Limay (à compléter). Carrefour CQP alternance : à ignorer.
 Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – préparateur de commandes.

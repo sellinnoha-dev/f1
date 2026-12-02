@@ -1,6 +1,6 @@
 # Suivi candidatures — job étudiant (départ Verneuil-sur-Seine)
 
-Mis à jour : 01/12/2026 (recherche auto) — Jour 1 (Noha quitte Zeiss : samedi entièrement libre + vendredi dès 15h)
+Mis à jour : 02/12/2026 (recherche auto) — Jour 1 (Noha quitte Zeiss : samedi entièrement libre + vendredi dès 15h)
 
 | # | Entreprise | Poste | Lieu | Lien | Date candidature | Mode | Message envoyé | Statut | Relance | Salaire |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -78,4 +78,10 @@ Total confirmé : ~17 candidatures. Réponses de recruteurs : 0. Entretiens : 0.
 - HelloWork : CV consulté par **JD Sports** (vendeur CDD temps partiel) et **Jack & Jones** (vendeur prêt-à-porter temps partiel) — signal positif, pas encore une réponse.
 - ⚠️ **Aquila RH Le Vésinet (30/11)** : « nouveau contrat à signer » pour une mission chez CARL ZEISS VISION FRANCE via l'app Mistertemp — à clarifier avec Noha (il pensait ne plus y travailler). NE RIEN SIGNER sans qu'il ait lu les dates/horaires.
 - Toujours à faire : Gojob Limay (à compléter). Carrefour CQP alternance : à ignorer.
+
+### Mise à jour Gmail 02/12
+- ❌ REFUS : Jack & Jones – vendeur prêt-à-porter temps partiel (01/12).
+- ✅ Nouvelles candidatures confirmées : Préparateur drive étudiant vendredi (Indeed), Commis de cuisine CDI week-end 10 h Chambourcy (Indeed).
+- Cumul : ~19 candidatures confirmées, 1 refus, 0 entretien.
+- À finaliser : Gojob Limay, Carrefour Employé de rayon alimentaire.
 Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – préparateur de commandes.

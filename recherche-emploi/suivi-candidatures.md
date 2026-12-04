@@ -45,6 +45,11 @@ Mis à jour : 02/12/2026 (recherche auto) — Jour 1 (Noha quitte Zeiss : samedi
 | 40 | Interaction Pontoise | Préparateur de commandes (intérim) | Pontoise (95) | (alerte Jooble dans Gmail) | — | Agence | — | À contacter | — | Non indiqué |
 | 41 | Agence non précisée | Magasinier intérim, heures sup le week-end | Cergy (95) | https://www.meteojob.com/Cergy-(95)-Emploi-Pr%C3%A9parateur-De-Commandes | — | Annonce | — | À vérifier | — | 13,50 €/h (annoncé) |
 | 42 | Gojob (client grande distribution) | Préparateur de commandes drive intérim | Limay (78) | (mail Gojob 30/11) | — | Gojob | — | ⚠️ Candidature À COMPLÉTER | — | Non indiqué |
+| 43 | Crit (intérim) | Agent de conditionnement | Épône (78) | https://fr.jooble.org/away/3258737728813604924 | — | Annonce | — | Piste 04/12 | — | 12,51 €/h |
+| 44 | Auchan Retail | Équipier de commerce, CDI | Tessancourt-sur-Aubette (78) | https://www.hellowork.com/fr-fr/emplois/85877753.html | — | Annonce | — | Piste 04/12 (horaires à vérifier) | — | Non indiqué |
+| 45 | Groupement Mousquetaires (Intermarché) | Hôte de caisse, CDI | Mantes-la-Jolie (78) | https://www.hellowork.com/fr-fr/emplois/86149641.html | — | Annonce | — | Piste 04/12 (temps de travail à vérifier) | — | 12,51 €/h |
+| 46 | Saveurs et Vie | Préparateur de commandes CDD 35 h | Saint-Ouen-l'Aumône (95) | https://www.hellowork.com/fr-fr/emplois/86139831.html | — | Annonce | — | Piste 04/12 (option vacances de Noël) | — | 1 897–2 027 €/mois brut |
+| 47 | DLSI (intérim) | Magasinier / préparateur de commandes | Saint-Ouen-l'Aumône (95) | https://www.hellowork.com/fr-fr/emplois/85876330.html | — | Annonce | — | Piste 04/12 (sans doute temps plein → missions vacances) | — | 13 €/h |
 | 5 | Colis Privé | Chauffeur livreur (CDI) | Ecquevilly (78) | https://fr.indeed.com/q-livreur-colis-l-yvelines-emplois.html | — | — | — | Peu compatible (CDI, sans doute temps plein) — à vérifier si temps partiel | — | 12,31–12,32 €/h (brut probable) |
 
 ## Compteurs (au 30/11)
@@ -85,3 +90,9 @@ Total confirmé : ~17 candidatures. Réponses de recruteurs : 0. Entretiens : 0.
 - Cumul : ~19 candidatures confirmées, 1 refus, 0 entretien.
 - À finaliser : Gojob Limay, Carrefour Employé de rayon alimentaire.
 Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – préparateur de commandes.
+
+
+## Mise à jour Gmail 04/12
+- Aucune réponse recruteur (ni entretien, ni refus) depuis le 03/12.
+- Cumul inchangé : ~19 candidatures confirmées, 1 refus, 0 entretien proposé, 0 confirmé.
+- Nouvelles pistes 43–47 (voir 2026-12-04.md).

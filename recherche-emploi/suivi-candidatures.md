@@ -100,6 +100,6 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 
 
 ## Mise à jour Gmail 05/12
-- 🟢 Aquila RH Le Vésinet : contrat à signer (04/12, 11h01) + « Votre mission démarre demain chez CARL ZEISS VISION FRANCE » (04/12, 17h03) → mission prévue le samedi 05/12, 11 rue Chappe, Les Mureaux. À confirmer par Noha (signée ? horaires ? durée ?).
+- 🟢 Aquila RH Le Vésinet : contrat à signer (04/12, 12h01) + « Votre mission démarre demain chez CARL ZEISS VISION FRANCE » (04/12, 17h03) → mission prévue le samedi 05/12, 11 rue Chappe, Les Mureaux. À confirmer par Noha (signée ? horaires ? durée ?).
 - HelloWork : 1 recruteur a consulté le CV (04/12).
 - Aucun entretien / refus nouveau. Cumul : ~19 confirmées, 1 refus, 0 entretien.

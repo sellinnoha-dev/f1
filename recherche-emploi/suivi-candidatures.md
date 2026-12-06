@@ -51,6 +51,7 @@ Mis à jour : 02/12/2026 (recherche auto) — Jour 1 (Noha quitte Zeiss : samedi
 | 46 | Saveurs et Vie | Préparateur de commandes CDD 35 h | Saint-Ouen-l'Aumône (95) | https://www.hellowork.com/fr-fr/emplois/86139831.html | — | Annonce | — | Piste 04/12 (option vacances de Noël) | — | 1 897–2 027 €/mois brut |
 | 47 | DLSI (intérim) | Magasinier / préparateur de commandes | Saint-Ouen-l'Aumône (95) | https://www.hellowork.com/fr-fr/emplois/85876330.html | — | Annonce | — | Piste 04/12 (sans doute temps plein → missions vacances) | — | 13 €/h |
 | 48 | E.Leclerc (Espace Culturel) | Hôte(sse) de caisse | Magny-en-Vexin (95) | https://fr.jooble.org/away/1305082577274470749 | — | Annonce | — | Piste 05/12 (sans doute temps plein → option Noël) | — | ~1 960 €/mois brut |
+| 49 | E.Leclerc | Préparateur·rice de commandes | Osny (95) | https://fr.jooble.org/away/2148428931849426322 | — | Annonce | — | Piste 06/12 (horaires non indiqués, annonce de ~11 j) | — | Non indiqué |
 | 5 | Colis Privé | Chauffeur livreur (CDI) | Ecquevilly (78) | https://fr.indeed.com/q-livreur-colis-l-yvelines-emplois.html | — | — | — | Peu compatible (CDI, sans doute temps plein) — à vérifier si temps partiel | — | 12,31–12,32 €/h (brut probable) |
 
 ## Compteurs (au 30/11)
@@ -103,3 +104,9 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - 🟢 Aquila RH Le Vésinet : contrat à signer (04/12, 12h01) + « Votre mission démarre demain chez CARL ZEISS VISION FRANCE » (04/12, 17h03) → mission prévue le samedi 05/12, 11 rue Chappe, Les Mureaux. À confirmer par Noha (signée ? horaires ? durée ?).
 - HelloWork : 1 recruteur a consulté le CV (04/12).
 - Aucun entretien / refus nouveau. Cumul : ~19 confirmées, 1 refus, 0 entretien.
+
+
+## Mise à jour Gmail 06/12
+- HelloWork (05/12) : offres clôturées → « Employé de Rayon Alimentaire » et une offre Esallia (candidatures HelloWork de Noha). Pas un refus explicite, mais à considérer comme terminé.
+- Mission Aquila RH / Zeiss du 05/12 : pas de nouveau mail ; statut à confirmer par Noha.
+- Cumul : ~19 confirmées, 1 refus, 2 offres clôturées, 0 entretien.

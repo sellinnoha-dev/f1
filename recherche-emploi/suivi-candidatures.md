@@ -110,3 +110,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - HelloWork (05/12) : offres clôturées → « Employé de Rayon Alimentaire » et une offre Esallia (candidatures HelloWork de Noha). Pas un refus explicite, mais à considérer comme terminé.
 - Mission Aquila RH / Zeiss du 05/12 : pas de nouveau mail ; statut à confirmer par Noha.
 - Cumul : ~19 confirmées, 1 refus, 2 offres clôturées, 0 entretien.
+
+## Mise à jour 07/12
+- Jour de relance des 9 candidatures du 30/11 (messages dans 2026-12-07.md). Ne rien marquer « relancé » sans confirmation de Noha.
+- Mistertemp : réinitialisation de mot de passe le 06/12. Mission Zeiss 05/12 : statut à confirmer.
+- Aucune réponse recruteur. Cumul : ~19 confirmées, 1 refus, 2 offres clôturées, 0 entretien.

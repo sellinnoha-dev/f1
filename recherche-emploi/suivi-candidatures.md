@@ -52,6 +52,9 @@ Mis à jour : 02/12/2026 (recherche auto) — Jour 1 (Noha quitte Zeiss : samedi
 | 47 | DLSI (intérim) | Magasinier / préparateur de commandes | Saint-Ouen-l'Aumône (95) | https://www.hellowork.com/fr-fr/emplois/85876330.html | — | Annonce | — | Piste 04/12 (sans doute temps plein → missions vacances) | — | 13 €/h |
 | 48 | E.Leclerc (Espace Culturel) | Hôte(sse) de caisse | Magny-en-Vexin (95) | https://fr.jooble.org/away/1305082577274470749 | — | Annonce | — | Piste 05/12 (sans doute temps plein → option Noël) | — | ~1 960 €/mois brut |
 | 49 | E.Leclerc | Préparateur·rice de commandes | Osny (95) | https://fr.jooble.org/away/2148428931849426322 | — | Annonce | — | Piste 06/12 (horaires non indiqués, annonce de ~11 j) | — | Non indiqué |
+| 50 | Aquila RH (intérim) | Préparateur de commandes samedi | Bazainville (78) | https://fr.jooble.org/away/8415399379067641245 | — | Annonce | — | Piste 08/12 | — | 12,51 €/h |
+| 51 | Jungle Party | Vendeur / employé polyvalent (parc de jeux) | Oulins (28) | https://fr.indeed.com/viewjob?jk=dd1564a3bad04c91 | — | Annonce | — | Piste 08/12 | — | 12,51 €/h |
+| 52 | Barbecue & Co | Vendeur univers épicerie | Feucherolles (78) | https://fr.indeed.com/viewjob?jk=bb02b9b85a76b520 | — | Annonce | — | Piste 08/12 (salaire mensuel → sans doute temps plein, option Noël) | — | 1 795–2 395 €/mois brut |
 | 5 | Colis Privé | Chauffeur livreur (CDI) | Ecquevilly (78) | https://fr.indeed.com/q-livreur-colis-l-yvelines-emplois.html | — | — | — | Peu compatible (CDI, sans doute temps plein) — à vérifier si temps partiel | — | 12,31–12,32 €/h (brut probable) |
 
 ## Compteurs (au 30/11)
@@ -115,3 +118,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Jour de relance des 9 candidatures du 30/11 (messages dans 2026-12-07.md). Ne rien marquer « relancé » sans confirmation de Noha.
 - Mistertemp : réinitialisation de mot de passe le 06/12. Mission Zeiss 05/12 : statut à confirmer.
 - Aucune réponse recruteur. Cumul : ~19 confirmées, 1 refus, 2 offres clôturées, 0 entretien.
+
+
+## Mise à jour Gmail 08/12
+- ❌ REFUS Lidl – Préparateur de commandes étudiant (07/12, 13h03). Noha a répondu à noreply@lidl.com → message non distribué (adresse automatique, personne ne lit).
+- Cumul : ~19 confirmées, 2 refus (Jack & Jones, Lidl), 2 offres clôturées, 0 entretien.

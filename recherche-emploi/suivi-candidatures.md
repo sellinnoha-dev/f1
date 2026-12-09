@@ -123,3 +123,7 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 ## Mise à jour Gmail 08/12
 - ❌ REFUS Lidl – Préparateur de commandes étudiant (07/12, 13h03). Noha a répondu à noreply@lidl.com → message non distribué (adresse automatique, personne ne lit).
 - Cumul : ~19 confirmées, 2 refus (Jack & Jones, Lidl), 2 offres clôturées, 0 entretien.
+
+## Mise à jour Gmail 09/12
+- Aucune réponse recruteur. Bulletin de paie Mistertemp de novembre disponible.
+- Cumul : ~19 confirmées, 2 refus, 2 offres clôturées, 0 entretien.

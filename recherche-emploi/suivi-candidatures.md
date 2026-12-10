@@ -44,7 +44,7 @@ Mis à jour : 02/12/2026 (recherche auto) — Jour 1 (Noha quitte Zeiss : samedi
 | 39 | Adecco Cergy | Préparateur intérim (client St-Ouen-l'Aumône) | Cergy / St-Ouen-l'Aumône (95) | https://fr.jooble.org/emploi-preparateur-commande/Cergy%2C-Val+d'Oise | — | Agence | — | À contacter (demander créneaux sam/vacances) | — | Non indiqué |
 | 40 | Interaction Pontoise | Préparateur de commandes (intérim) | Pontoise (95) | (alerte Jooble dans Gmail) | — | Agence | — | À contacter | — | Non indiqué |
 | 41 | Agence non précisée | Magasinier intérim, heures sup le week-end | Cergy (95) | https://www.meteojob.com/Cergy-(95)-Emploi-Pr%C3%A9parateur-De-Commandes | — | Annonce | — | À vérifier | — | 13,50 €/h (annoncé) |
-| 42 | Gojob (client grande distribution) | Préparateur de commandes drive intérim | Limay (78) | (mail Gojob 30/11) | — | Gojob | — | ⚠️ Candidature À COMPLÉTER | — | Non indiqué |
+| 42 | Gojob (client grande distribution) | Préparateur de commandes drive intérim | Limay (78) | (mail Gojob 30/11) | — | Gojob | — | ❌ Clôturée 09/12 (test de compétences non fait) | — | Non indiqué |
 | 43 | Crit (intérim) | Agent de conditionnement | Épône (78) | https://fr.jooble.org/away/3258737728813604924 | — | Annonce | — | Piste 04/12 | — | 12,51 €/h |
 | 44 | Auchan Retail | Équipier de commerce, CDI | Tessancourt-sur-Aubette (78) | https://www.hellowork.com/fr-fr/emplois/85877753.html | — | Annonce | — | Piste 04/12 (horaires à vérifier) | — | Non indiqué |
 | 45 | Groupement Mousquetaires (Intermarché) | Hôte de caisse, CDI | Mantes-la-Jolie (78) | https://www.hellowork.com/fr-fr/emplois/86149641.html | — | Annonce | — | Piste 04/12 (temps de travail à vérifier) | — | 12,51 €/h |
@@ -127,3 +127,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 ## Mise à jour Gmail 09/12
 - Aucune réponse recruteur. Bulletin de paie Mistertemp de novembre disponible.
 - Cumul : ~19 confirmées, 2 refus, 2 offres clôturées, 0 entretien.
+
+## Mise à jour Gmail 10/12
+- ❌ REFUS Carrefour – Employé commercial caisse « Idéal étudiant », réf. 2026-143172 (10/12, 9h38).
+- ❌ Gojob Limay préparateur drive : dossier clôturé, test de compétences non réalisé (09/12).
+- Cumul : ~19 confirmées, 3 refus (Jack & Jones, Lidl, Carrefour caisse), 3 clôturées (HelloWork ×2, Gojob), 0 entretien.

@@ -132,3 +132,7 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - ❌ REFUS Carrefour – Employé commercial caisse « Idéal étudiant », réf. 2026-143172 (10/12, 9h38).
 - ❌ Gojob Limay préparateur drive : dossier clôturé, test de compétences non réalisé (09/12).
 - Cumul : ~19 confirmées, 3 refus (Jack & Jones, Lidl, Carrefour caisse), 3 clôturées (HelloWork ×2, Gojob), 0 entretien.
+
+## Mise à jour Gmail 11/12
+- 🟢 Aquila RH Le Vésinet : nouveau contrat à signer pour une mission CARL ZEISS VISION FRANCE (11/12, 10h02) → 2e contrat Zeiss après celui du 04/12. Noha semble avoir repris des missions Zeiss (à confirmer).
+- Pas d'autre réponse recruteur. Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien.

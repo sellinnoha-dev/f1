@@ -136,3 +136,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 ## Mise à jour Gmail 11/12
 - 🟢 Aquila RH Le Vésinet : nouveau contrat à signer pour une mission CARL ZEISS VISION FRANCE (11/12, 10h02) → 2e contrat Zeiss après celui du 04/12. Noha semble avoir repris des missions Zeiss (à confirmer).
 - Pas d'autre réponse recruteur. Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien.
+
+## Mise à jour Gmail 12/12
+- 🟢 Aquila RH : « Votre mission démarre demain chez CARL ZEISS VISION FRANCE » (11/12, 17h08) → mission Zeiss le 12/12.
+- Nouvelles pistes (non postulées) : 53 Leclerc drive Magny-en-Vexin, 54 Sarawak GMS Flins, 55 Triangle Intérim Le Tremblay-sur-Mauldre, 56 Grand Frais Mantes-la-Ville, 57 Lindt Giverny, 58 Elior Limay (liens dans 2026-12-12.md).
+- Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.

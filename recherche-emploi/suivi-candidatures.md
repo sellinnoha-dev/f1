@@ -141,3 +141,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - 🟢 Aquila RH : « Votre mission démarre demain chez CARL ZEISS VISION FRANCE » (11/12, 17h08) → mission Zeiss le 12/12.
 - Nouvelles pistes (non postulées) : 53 Leclerc drive Magny-en-Vexin, 54 Sarawak GMS Flins, 55 Triangle Intérim Le Tremblay-sur-Mauldre, 56 Grand Frais Mantes-la-Ville, 57 Lindt Giverny, 58 Elior Limay (liens dans 2026-12-12.md).
 - Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 13/12
+- Aucune réponse recruteur, aucun refus, aucun entretien.
+- Nouvelles pistes (non postulées) : 59 Auchan drive Buchelay, 60 GT Logistics St-Ouen-l'Aumône, 61 GEPSA Osny, 62 Bouygues Telecom Osny (liens dans 2026-12-13.md).
+- Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.

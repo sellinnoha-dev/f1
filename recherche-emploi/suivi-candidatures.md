@@ -151,3 +151,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Aucune réponse recruteur, aucun refus, aucun entretien (Gojob : questionnaire de satisfaction seulement).
 - Nouvelles pistes (non postulées) : 63 Intermarché Mareil-sur-Mauldre, 64 Crit/Krys Bazainville, 65 Monoprix Le Pecq, 66 Quiksilver Les Clayes-sous-Bois, 67 Assadia Aincourt (liens dans 2026-12-14.md). Lien HelloWork n°59 Auchan : emplois/86453773.
 - Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 15/12
+- JD Sports (vendeur CDD temps partiel, HelloWork) : seulement un questionnaire HelloWork le 14/12, aucune réponse recruteur → à relancer.
+- Nouvelles pistes (non postulées) : 68 Artus Intérim Limay, 69 Crit Cergy, 70 Boulangerie Ange Orgeval, 71 Triangle Houdan, 72 Grand Frais Cormeilles (liens dans 2026-12-15.md).
+- Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.

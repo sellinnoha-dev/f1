@@ -156,3 +156,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - JD Sports (vendeur CDD temps partiel, HelloWork) : seulement un questionnaire HelloWork le 14/12, aucune réponse recruteur → à relancer.
 - Nouvelles pistes (non postulées) : 68 Artus Intérim Limay, 69 Crit Cergy, 70 Boulangerie Ange Orgeval, 71 Triangle Houdan, 72 Grand Frais Cormeilles (liens dans 2026-12-15.md).
 - Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 16/12
+- Aucune réponse de recruteur, aucun refus, aucun entretien.
+- Nouvelles pistes (non postulées) : 73 Intersport Cergy, 74 Poullain Osny (caisse), 75 Poullain Osny (végétal), 76 Prolians Saint-Ouen-l'Aumône. Liens dans 2026-12-16.md.
+- Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.

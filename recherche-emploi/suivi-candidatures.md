@@ -166,3 +166,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Aucune réponse de recruteur (Gojob : questionnaire de satisfaction seulement).
 - Nouvelles pistes (non postulées) : 77 Lidl Osny (étudiant), 78 Alternativ'Emploi Buchelay, 79 Oxygène Saint-Ouen-l'Aumône, 80 Start People Saint-Ouen-l'Aumône, 81 Sofitex Herblay, 82 Sintel Puiseux, 83 Leclerc Osny, 84 Histoire d'Or Osny. Liens dans 2026-12-17.md.
 - Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 18/12
+- Aucune réponse de recruteur.
+- Nouvelles pistes (non postulées) : 85 DLSI Vernon, 86 Interaction Saint-Ouen-l'Aumône, 87 Gamm Vert caisse, 88 Castorama Les Clayes, 89 Castorama Coignières, 90–91 Monoprix Versailles, 92 Bouygues Osny. Liens dans 2026-12-18.md.
+- Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.

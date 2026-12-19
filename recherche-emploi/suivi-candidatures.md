@@ -171,3 +171,9 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Aucune réponse de recruteur.
 - Nouvelles pistes (non postulées) : 85 DLSI Vernon, 86 Interaction Saint-Ouen-l'Aumône, 87 Gamm Vert caisse, 88 Castorama Les Clayes, 89 Castorama Coignières, 90–91 Monoprix Versailles, 92 Bouygues Osny. Liens dans 2026-12-18.md.
 - Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 19/12
+- Aquila RH : contrat Zeiss à signer + mission démarrant le 19/12 aux Mureaux (mission existante, pas une nouvelle candidature).
+- Aucune réponse de recruteur.
+- Nouvelles pistes (non postulées) : 93 Intermarché drive Orgeval, 94 Intermarché Mantes étudiant sam+dim, 95 Intermarché Poissy. Liens dans 2026-12-19.md.
+- Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.

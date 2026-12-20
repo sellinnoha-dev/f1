@@ -177,3 +177,9 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Aucune réponse de recruteur.
 - Nouvelles pistes (non postulées) : 93 Intermarché drive Orgeval, 94 Intermarché Mantes étudiant sam+dim, 95 Intermarché Poissy. Liens dans 2026-12-19.md.
 - Cumul : ~19 confirmées, 3 refus, 3 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 20/12
+- HelloWork : offre Auchan Retail « Équipier de commerce contrat étudiant » retirée, sans contact → clôturée sans réponse.
+- Aucune réponse de recruteur.
+- Nouvelles pistes (non postulées) : 96–97 Iziwork Conflans, 98 Job Direct St-Ouen-l'Aumône, 99 Triangle Vernon, 100 Gaillon. Liens dans 2026-12-20.md.
+- Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.

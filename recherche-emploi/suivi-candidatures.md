@@ -188,3 +188,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Aucune réponse de recruteur.
 - Nouvelle piste (non postulée) : 101 Actual St-Ouen-l'Aumône. Liens dans 2026-12-21.md.
 - Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 22/12
+- Aucune réponse de recruteur.
+- Nouvelles pistes (non postulées) : 102 Aquila Épône magasinier piéton, 103 Aquila Aubergenville, 104 Aquila Les Mureaux, 105 Artus Guerville. Liens dans 2026-12-22.md.
+- Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.

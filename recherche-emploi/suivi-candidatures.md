@@ -193,3 +193,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Aucune réponse de recruteur.
 - Nouvelles pistes (non postulées) : 102 Aquila Épône magasinier piéton, 103 Aquila Aubergenville, 104 Aquila Les Mureaux, 105 Artus Guerville. Liens dans 2026-12-22.md.
 - Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 23/12
+- Aucune réponse de recruteur.
+- Nouvelles pistes (non postulées) : 106 Iziwork Vernon, 107 Option Intérim Cormeilles, 108 Aquila Bazainville, 109–110 Armand Thiery Montesson / St-Germain (temps partiel), 111 Action Sartrouville. Liens dans 2026-12-23.md.
+- Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.

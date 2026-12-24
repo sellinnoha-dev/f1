@@ -198,3 +198,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Aucune réponse de recruteur.
 - Nouvelles pistes (non postulées) : 106 Iziwork Vernon, 107 Option Intérim Cormeilles, 108 Aquila Bazainville, 109–110 Armand Thiery Montesson / St-Germain (temps partiel), 111 Action Sartrouville. Liens dans 2026-12-23.md.
 - Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 24/12
+- Aucune réponse de recruteur.
+- Nouvelles pistes (non postulées) : 112 Intermarché Verneuil-sur-Seine équipier commerce étudiant (Indeed jk=918f43ab66bed124) — PRIORITÉ ; 113 Leclerc Cergy employé polyvalent.
+- Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.

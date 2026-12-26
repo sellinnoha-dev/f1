@@ -203,3 +203,8 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Aucune réponse de recruteur.
 - Nouvelles pistes (non postulées) : 112 Intermarché Verneuil-sur-Seine équipier commerce étudiant (Indeed jk=918f43ab66bed124) — PRIORITÉ ; 113 Leclerc Cergy employé polyvalent.
 - Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 25-26/12
+- Aucune réponse de recruteur pour une candidature.
+- Nouvelles pistes (non postulées) : 114 à 118 (voir 2026-12-26.md). 112 Intermarché Verneuil toujours en ligne.
+- Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.

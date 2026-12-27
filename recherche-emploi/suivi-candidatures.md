@@ -208,3 +208,7 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 - Aucune réponse de recruteur pour une candidature.
 - Nouvelles pistes (non postulées) : 114 à 118 (voir 2026-12-26.md). 112 Intermarché Verneuil toujours en ligne.
 - Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 27/12
+- Aucune réponse de recruteur. Nouvelles pistes 119-120 (voir 2026-12-27.md).
+- Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.

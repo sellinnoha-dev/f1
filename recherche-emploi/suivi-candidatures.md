@@ -220,3 +220,7 @@ Nouvelle piste vue dans les alertes : INTERACTION Pontoise (intérim) – prépa
 ## Mise à jour Gmail 29/12
 - Aucune réponse de recruteur. Nouvelles pistes 122-123 (voir 2026-12-29.md).
 - Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.
+
+## Mise à jour Gmail 30/12
+- Aucune réponse de recruteur. Nouvelle piste 124 Intersport Cergy.
+- Cumul : ~19 confirmées, 3 refus, 4 clôturées, 0 entretien proposé, 0 confirmé.
